@@ -35,7 +35,7 @@ def test_current_version_surfaces_are_synchronized() -> None:
     assert __version__ == "1.0.6"
     assert "townlight-meetings 1.0.6" in current_docs
     assert "Townlight Beta 1" in current_docs
-    assert "AGPL-3.0-only" in current_docs
+    assert "Apache-2.0" in current_docs
     assert "0.1.0.dev0" not in current_docs
     assert "## [1.0.4] - 2026-06-13" in changelog
     assert "## [1.0.0] - 2026-05-06" in changelog
